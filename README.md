@@ -1,40 +1,65 @@
+<p align="center">
+  <img src="https://raw.githubusercontent.com/mamun01eee/mamun01eee/main/assets/banner.svg" width="100%" alt="Abdullah Al Mamun: Electrical Technician, Power Sector and Industrial Electrical"/>
+</p>
+
+<div align="center">
+
 # Electrical Projects
 
-Department-related electrical projects by **Abdullah Al Mamun**, Electrical Technician from Meherpur, Bangladesh. This repository documents practical work across power systems, industrial electrical installation and small control builds. My main focus is electrical work in the power sector and industry.
+### Hands-on electrical work by Abdullah Al Mamun
 
-## IPS & Solar System Work
+Electrical Technician: Power Sector and Industrial Electrical, Meherpur, Bangladesh
 
-Installation and servicing of IPS (inverter) and solar power systems, including inverter and battery setup, charge control, load wiring and changeover arrangements for backup power.
+[![Portfolio](https://img.shields.io/badge/Portfolio-30_Interactive_Diagrams-0B1F3A?style=for-the-badge)](https://mamun01eee.github.io/abdullah-al-mamun-portfolio/)
+![Focus](https://img.shields.io/badge/Focus-Power_Sector_and_Industry-F5A623?style=for-the-badge)
 
-**Skills used:** inverter and battery wiring, solar panel connections, load calculation basics, safe isolation, testing and troubleshooting.
+</div>
 
-## Motor Control & Panel Wiring
+---
 
-Motor starter and control circuits, control panel wiring and assembly, and industrial wiring for machines and distribution boards.
+## About this repository
 
-**Skills used:** reading control schematics, contactors and overload relays, push-button stations, interlocking, panel layout, termination and continuity testing.
+A collection of hands-on electrical projects and study diagrams covering the work I do in the power sector and industry. The full interactive versions, with tap a block views, step by step sequences and safety checks, are on my portfolio site.
 
-## Switchgear Experiments
+## Project areas
 
-Hands-on experiments with switchgear and protection devices used in distribution and motor circuits.
+### Motor Control and Panel Wiring
 
-**Skills used:** MCB/MCCB and fuse selection basics, protection coordination concepts, earthing, insulation and fault-finding practice.
+- Star-delta starter: power and control circuits, timer changeover, interlocking and overload protection
+- DOL starter and reversing circuits with control wiring practice
+- Panel wiring: distribution boards, MCB and RCCB selection, cable dressing and load balancing
 
-## Arduino & ESP32 Control Builds
+### Switchgear and Protection
 
-Small control and measurement builds using Arduino and ESP32 with sensors, relays and displays — for example monitoring and switching loads under sensor control.
+- Substation layout and transformer protection schemes
+- Earthing systems, PFI panels and ATS changeover concepts
+- Three-phase distribution, cable sizing and voltage drop calculation
 
-**Skills used:** embedded C/C++ sketch writing, sensor interfacing, relay driving, power supply wiring and debugging with a multimeter.
+### IPS and Solar Systems
 
-## Drone Build
+- IPS backup systems: battery, inverter and changeover wiring
+- Solar street light system design and wiring
+- Substation battery and DC control supply
 
-Building and wiring a small drone, covering frame assembly, motor and ESC connections, flight-controller wiring and power distribution.
+### Arduino and ESP32 Control Builds
 
-**Skills used:** brushless motor and ESC wiring, battery handling, soldering, continuity checks and systematic fault-finding.
+- Practical electronics builds with fault diagnosis and circuit testing
+- Sensor and control projects as supporting skills for industrial work
 
-## About
+### Electronics
 
-- **Portfolio:** https://mamun01eee.github.io/abdullah-al-mamun-portfolio/
-- **GitHub profile:** https://github.com/mamun01eee
-- **Email:** mamun01eee@gmail.com
-- **Location:** Meherpur, Bangladesh
+- Regulated DC power supply and SMPS power supply design
+- Transistor and MOSFET switching for relay and motor control
+- 555 timer control circuits and op-amp sensor amplification
+
+### Supporting Automation
+
+- VFD motor speed control and PLC based conveyor control, from industrial automation training at BM Engineering
+
+## Related
+
+- Portfolio with 30 interactive diagrams: https://mamun01eee.github.io/abdullah-al-mamun-portfolio/
+- Portfolio repository: https://github.com/mamun01eee/abdullah-al-mamun-portfolio
+- GitHub profile: https://github.com/mamun01eee
+- LinkedIn: https://www.linkedin.com/in/abdullah-al-mamun-842561458
+- Email: mamun01eee@gmail.com
