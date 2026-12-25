@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/mamun01eee/mamun01eee/main/assets/banner.svg" width="100%" alt="Abdullah Al Mamun: Electrical Technician, Power Sector and Industrial Electrical"/>
+  <img src="https://raw.githubusercontent.com/mamun01eee/mamun01eee/main/assets/banner.svg" width="100%" alt="Abdullah Al Mamun: Power Sector and Industrial Electrical"/>
 </p>
 
 <div align="center">
@@ -8,7 +8,7 @@
 
 ### Hands-on electrical work by Abdullah Al Mamun
 
-Electrical Technician: Power Sector and Industrial Electrical, Meherpur, Bangladesh
+Power Sector and Industrial Electrical, Meherpur, Bangladesh
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-30_Interactive_Diagrams-0B1F3A?style=for-the-badge)](https://mamun01eee.github.io/abdullah-al-mamun-portfolio/)
 ![Focus](https://img.shields.io/badge/Focus-Power_Sector_and_Industry-F5A623?style=for-the-badge)
