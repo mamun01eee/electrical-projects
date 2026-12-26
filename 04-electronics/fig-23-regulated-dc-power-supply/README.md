@@ -35,4 +35,4 @@ Step by step: 230 V AC enters through a fuse and switch, the 12-0-12 V transform
 
 ---
 
-[Back to all 30 projects](../../README.md) | [Live portfolio](https://mamun01eee.github.io/abdullah-al-mamun-portfolio/) | [GitHub profile](https://github.com/mamun01eee)
+[Back to all projects](../../README.md) | [Live portfolio](https://mamun01eee.github.io/abdullah-al-mamun-portfolio/) | [GitHub profile](https://github.com/mamun01eee)

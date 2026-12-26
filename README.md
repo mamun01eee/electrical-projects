@@ -2,12 +2,12 @@
 
 # Electrical Projects
 
-### 30 hands-on electrical diagrams by Abdullah Al Mamun
+### Hands-on electrical diagrams by Abdullah Al Mamun
 
 Power Sector and Industrial Electrical, Meherpur, Bangladesh. Every project below has its own page with the full diagram, components and blocks, working sequence and safety checks. The live interactive versions, with tap a block views, are on the portfolio site.
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-30_Interactive_Diagrams-0B1F3A?style=for-the-badge)](https://mamun01eee.github.io/abdullah-al-mamun-portfolio/)
-![Projects](https://img.shields.io/badge/Projects-30-F5A623?style=for-the-badge)
+![Projects](https://img.shields.io/badge/Projects-Interactive_Diagrams-F5A623?style=for-the-badge)
 ![Categories](https://img.shields.io/badge/Categories-5-1F6F5B?style=for-the-badge)
 
 ## Power Sector & Distribution

@@ -35,4 +35,4 @@ Step by step: supply goes to pin 8 and ground to pin 1, the timing capacitor cha
 
 ---
 
-[Back to all 30 projects](../../README.md) | [Live portfolio](https://mamun01eee.github.io/abdullah-al-mamun-portfolio/) | [GitHub profile](https://github.com/mamun01eee)
+[Back to all projects](../../README.md) | [Live portfolio](https://mamun01eee.github.io/abdullah-al-mamun-portfolio/) | [GitHub profile](https://github.com/mamun01eee)
