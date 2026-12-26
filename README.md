@@ -69,5 +69,5 @@ Power Sector and Industrial Electrical, Meherpur, Bangladesh. Every project belo
 
 - Live portfolio with interactive diagrams: https://mamun01eee.github.io/abdullah-al-mamun-portfolio/
 - GitHub profile: https://github.com/mamun01eee
-- LinkedIn: https://www.linkedin.com/in/abdullah-al-mamun-842561458
+- LinkedIn: https://www.linkedin.com/in/mamun01eee/
 - Email: mamun01eee@gmail.com
