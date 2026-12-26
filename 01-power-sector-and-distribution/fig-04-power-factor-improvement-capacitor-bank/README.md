@@ -1,4 +1,4 @@
-# FIG. 04: Power Factor Improvement (Capacitor Bank)
+# Power Factor Improvement (Capacitor Bank)
 
 **Category:** Power Sector & Distribution  
 **Author:** [Abdullah Al Mamun](https://github.com/mamun01eee)  
@@ -13,7 +13,7 @@ Motors draw lagging reactive power; the capacitor bank supplies it locally so th
 ## Components and blocks
 
 | Block | Rating / state | What it does |
-| --- | --- | --- |
+| --- | --- |
 | Supply | LT INCOMER | Incoming LT supply to the main incomer. |
 | Main Incomer + CT | UPSTREAM OF EVERYTHING | CT on the incomer measures load plus capacitor current together. |
 | APFC Relay | CURRENT + VOLTAGE SENSING | CT current and a voltage sensing line from the LT bus give it the phase angle. |

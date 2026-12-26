@@ -1,4 +1,4 @@
-# FIG. 10: Cable Sizing & Voltage Drop Design
+# Cable Sizing & Voltage Drop Design
 
 **Category:** Power Sector & Distribution  
 **Author:** [Abdullah Al Mamun](https://github.com/mamun01eee)  
@@ -13,7 +13,7 @@ Choosing a cable is a calculation, not a guess: load current, installation metho
 ## Components and blocks
 
 | Block | Rating / state | What it does |
-| --- | --- | --- |
+| --- | --- |
 | Load Current | STEP 1 · LOAD | Design current from load power, power factor and supply voltage. |
 | Protective Device | STEP 2 · PROTECTION | Device rating above design current, below cable capacity: the cable is protected, not just the load. |
 | Cable Capacity | STEP 3 · DERATING | Table capacity corrected for installation method, grouping and ambient temperature. |

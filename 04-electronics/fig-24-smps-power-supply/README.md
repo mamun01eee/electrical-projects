@@ -1,4 +1,4 @@
-# FIG. 24: SMPS Power Supply
+# SMPS Power Supply
 
 **Category:** Electronics  
 **Author:** [Abdullah Al Mamun](https://github.com/mamun01eee)  
@@ -13,7 +13,7 @@ Step by step: fused mains passes an EMI filter that keeps switching noise off th
 ## Components and blocks
 
 | Block | Rating / state | What it does |
-| --- | --- | --- |
+| --- | --- |
 | AC Input + EMI Filter | INPUT | Fused mains input with EMI filter and inrush limiter, keeping switching noise off the line. |
 | Bridge + DC Bus | PRIMARY DC | Bridge rectifier and bulk capacitor make roughly 325 V DC from 230 V AC (230 x 1.414). |
 | PWM + MOSFET Switch | SWITCHING | PWM controller drives the MOSFET on and off about 65,000 times a second; duty cycle sets output. |

@@ -1,4 +1,4 @@
-# FIG. 17: IPS & Solar Power Systems
+# IPS & Solar Power Systems
 
 **Category:** IPS, Solar, Backup & Control  
 **Author:** [Abdullah Al Mamun](https://github.com/mamun01eee)  
@@ -13,7 +13,7 @@ Backup-power work covering the full chain: solar panel and battery on the input 
 ## Components and blocks
 
 | Block | Rating / state | What it does |
-| --- | --- | --- |
+| --- | --- |
 | Solar Panel | DC IN | PV array feeds DC into the controller through protected, fused leads. |
 | Controller / Inverter | MPPT CHARGE + CONVERT | MPPT charge controller charges the battery; the inverter converts DC to 230 V AC for the loads. |
 | Battery | BRANCH, FUSED | Battery bank on a fused branch: charging and discharging are separate steps, never at the same moment. |

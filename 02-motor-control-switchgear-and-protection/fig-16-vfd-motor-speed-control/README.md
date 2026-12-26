@@ -1,4 +1,4 @@
-# FIG. 16: VFD Motor Speed Control
+# VFD Motor Speed Control
 
 **Category:** Motor Control, Switchgear & Protection  
 **Author:** [Abdullah Al Mamun](https://github.com/mamun01eee)  
@@ -13,7 +13,7 @@ Variable speed without wasting energy: MCCB and line choke feed the drive, the V
 ## Components and blocks
 
 | Block | Rating / state | What it does |
-| --- | --- | --- |
+| --- | --- |
 | MCCB | INCOMER | MCCB sized to drive input current protects the feeder cable. |
 | Line Choke | INPUT FILTER | Input choke reduces harmonics and protects the drive rectifier from supply transients. |
 | VFD Drive | SPEED CONTROL | The drive rectifies AC to DC, then inverts it back at variable frequency: motor speed follows frequency. |

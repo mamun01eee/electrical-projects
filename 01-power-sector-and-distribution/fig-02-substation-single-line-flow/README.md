@@ -1,4 +1,4 @@
-# FIG. 02: Substation Single-Line Flow
+# Substation Single-Line Flow
 
 **Category:** Power Sector & Distribution  
 **Author:** [Abdullah Al Mamun](https://github.com/mamun01eee)  
@@ -13,7 +13,7 @@ One incoming supply, stepped down and split into protected feeders: with power-f
 ## Components and blocks
 
 | Block | Rating / state | What it does |
-| --- | --- | --- |
+| --- | --- |
 | 11 kV Incomer | HT SIDE | Isolator and circuit breaker / fuse protection on the 11 kV incoming line. |
 | Transformer | 11 kV / 400 V | Steps down to LT; neutral and tank earthed to the common grid. |
 | LT Switchgear | LOW-TENSION SIDE | Main ACB/MCCB incomer with kWh metering, feeding the DB and the PFI branch. |

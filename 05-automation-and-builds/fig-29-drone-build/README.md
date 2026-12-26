@@ -1,4 +1,4 @@
-# FIG. 29: Drone Build
+# Drone Build
 
 **Category:** Automation & Builds  
 **Author:** [Abdullah Al Mamun](https://github.com/mamun01eee)  
@@ -13,7 +13,7 @@ A quadcopter assembled and wired by hand: frame, brushless motors and ESCs, flig
 ## Components and blocks
 
 | Block | Rating / state | What it does |
-| --- | --- | --- |
+| --- | --- |
 | Battery | LIPO · XT60 | LiPo battery through an XT60 connector feeds the whole quadcopter. |
 | Power Dist. + Flight Ctrl | PDB POWER · FC SIGNAL | Power distribution board feeds the ESCs; the flight controller sends the control signals. |
 | Receiver | UART | Receiver link to the flight controller, with failsafe verified before flight. |

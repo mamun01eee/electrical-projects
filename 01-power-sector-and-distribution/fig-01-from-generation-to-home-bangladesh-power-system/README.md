@@ -1,4 +1,4 @@
-# FIG. 01: From Generation to Home: Bangladesh Power System
+# From Generation to Home: Bangladesh Power System
 
 **Category:** Power Sector & Distribution  
 **Author:** [Abdullah Al Mamun](https://github.com/mamun01eee)  
@@ -13,7 +13,7 @@ The single-line journey of electricity: generation → primary transmission → 
 ## Components and blocks
 
 | Block | Rating / state | What it does |
-| --- | --- | --- |
+| --- | --- |
 | Generation | 11-15.75 kV · 50 HZ | Alternator terminal voltage at the power station. |
 | Step-Up Transformer | GENERATING STATION | Raises voltage to transmission level: 400 kV backbone, with 230 kV and 132 kV as the next steps down. |
 | Primary Transmission | PGCB NATIONAL GRID | Bulk power over long distances at 400 / 230 / 132 kV. |
@@ -34,7 +34,7 @@ The single-line journey of electricity: generation → primary transmission → 
 ## Voltage-level ladder: Bangladesh
 
 | Stage | Voltage | Notes |
-| --- | --- | --- |
+| --- | --- |
 | Generation | 11-15.75 kV · 50 Hz | Alternator terminal voltage |
 | Primary transmission | 400 / 230 / 132 kV | PGCB national grid |
 | Secondary transmission | 33 kV | Grid substation output (sub-transmission) |

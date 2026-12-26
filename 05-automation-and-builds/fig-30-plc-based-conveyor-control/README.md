@@ -1,4 +1,4 @@
-# FIG. 30: PLC-Based Conveyor Control
+# PLC-Based Conveyor Control
 
 **Category:** Automation & Builds  
 **Author:** [Abdullah Al Mamun](https://github.com/mamun01eee)  
@@ -13,7 +13,7 @@ Industrial automation in one line: sensors and push buttons into the PLC, logic 
 ## Components and blocks
 
 | Block | Rating / state | What it does |
-| --- | --- | --- |
+| --- | --- |
 | Sensors | INPUTS | Photo-eye detects product, limit switches confirm position; inputs wired to PLC terminals. |
 | Push Buttons | OPERATOR INPUTS | Start/stop are PLC inputs; emergency stop is hardwired in the contactor circuit as well. |
 | PLC Controller | CONTROL LOGIC | Ladder logic sequences the conveyor, counts product and raises jam alarms after a timer. |

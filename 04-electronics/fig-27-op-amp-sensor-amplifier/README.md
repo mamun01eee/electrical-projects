@@ -1,4 +1,4 @@
-# FIG. 27: Op-Amp Sensor Amplifier
+# Op-Amp Sensor Amplifier
 
 **Category:** Electronics  
 **Author:** [Abdullah Al Mamun](https://github.com/mamun01eee)  
@@ -13,7 +13,7 @@ Step by step: the sensor (a shunt, thermistor divider, photodiode or similar) pr
 ## Components and blocks
 
 | Block | Rating / state | What it does |
-| --- | --- | --- |
+| --- | --- |
 | Sensor | INPUT | Sensor such as a shunt, thermistor divider or photodiode gives a small voltage that changes with the quantity. |
 | Input Protection | PROTECTION | Series resistor and clamp diodes protect the op-amp input from spikes and over-voltage. |
 | Non-Inverting Amplifier | AMPLIFICATION | Signal enters the non-inverting input (pin 3); high input impedance does not load the sensor. |

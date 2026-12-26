@@ -1,4 +1,4 @@
-# FIG. 23: Regulated DC Power Supply
+# Regulated DC Power Supply
 
 **Category:** Electronics  
 **Author:** [Abdullah Al Mamun](https://github.com/mamun01eee)  
@@ -13,7 +13,7 @@ Step by step: 230 V AC enters through a fuse and switch, the 12-0-12 V transform
 ## Components and blocks
 
 | Block | Rating / state | What it does |
-| --- | --- | --- |
+| --- | --- |
 | AC Input | INPUT | Fused 230 V AC mains input; fuse protects the transformer primary against faults. |
 | Step-Down Transformer | ISOLATION | Steps 230 V down to 12-0-12 V AC and isolates the low-voltage side from the mains. |
 | Bridge Rectifier | RECTIFICATION | Four 1N4007 diodes in a bridge convert both half-cycles of AC into pulsating DC. |

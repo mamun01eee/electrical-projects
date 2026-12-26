@@ -1,4 +1,4 @@
-# FIG. 21: Voltage Stabilizer & Over/Under Voltage Protection
+# Voltage Stabilizer & Over/Under Voltage Protection
 
 **Category:** IPS, Solar, Backup & Control  
 **Author:** [Abdullah Al Mamun](https://github.com/mamun01eee)  
@@ -13,7 +13,7 @@ Sense the incoming voltage, change taps on the single tapped auto-transformer wi
 ## Components and blocks
 
 | Block | Rating / state | What it does |
-| --- | --- | --- |
+| --- | --- |
 | Input Supply | FLUCTUATING MAINS | Power path enters the tapped winding; a separate sensing branch samples it. |
 | Tapped Auto-Transformer | ONE WINDING · RELAY TAPS | Tap relays select turns on the single winding to step voltage up or down. |
 | Control Board | SENSE + FEEDBACK | Input sensing and output feedback compared against the safe window around 230 V. |

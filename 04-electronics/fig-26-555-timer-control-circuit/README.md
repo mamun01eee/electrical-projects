@@ -1,4 +1,4 @@
-# FIG. 26: 555 Timer Control Circuit
+# 555 Timer Control Circuit
 
 **Category:** Electronics  
 **Author:** [Abdullah Al Mamun](https://github.com/mamun01eee)  
@@ -13,7 +13,7 @@ Step by step: supply goes to pin 8 and ground to pin 1, the timing capacitor cha
 ## Components and blocks
 
 | Block | Rating / state | What it does |
-| --- | --- | --- |
+| --- | --- |
 | DC Supply | POWER | Supply to pin 8, ground to pin 1; a 0.1 uF capacitor across the supply keeps it stable. |
 | Timing Resistors | TIMING | RA and RB set charge and discharge paths of the timing capacitor, fixing frequency and duty cycle. |
 | Timing Capacitor | TIMING | Capacitor charges toward two-thirds of supply and discharges to one-third, cycling the output. |

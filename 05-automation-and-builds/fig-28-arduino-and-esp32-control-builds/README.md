@@ -1,4 +1,4 @@
-# FIG. 28: Arduino & ESP32 Control Builds
+# Arduino & ESP32 Control Builds
 
 **Category:** Automation & Builds  
 **Author:** [Abdullah Al Mamun](https://github.com/mamun01eee)  
@@ -13,7 +13,7 @@ Microcontroller projects that sense, decide and switch: one sensor input, contro
 ## Components and blocks
 
 | Block | Rating / state | What it does |
-| --- | --- | --- |
+| --- | --- |
 | Sensor | ONE INPUT | Sensor input to the controller: the sense step of sense, decide, switch. |
 | Arduino / ESP32 | DECIDE | Controller logic decides from the sensor input and drives the output through a driver stage. |
 | Relay | COIL ON → NO CLOSES | Relay contact switches the separate load supply; contact rating checked for the load. |

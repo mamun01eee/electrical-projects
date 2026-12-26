@@ -1,4 +1,4 @@
-# FIG. 05: Distribution Board & Load Management
+# Distribution Board & Load Management
 
 **Category:** Power Sector & Distribution  
 **Author:** [Abdullah Al Mamun](https://github.com/mamun01eee)  
@@ -13,7 +13,7 @@ A distribution board is load management in a box: essential and general branches
 ## Components and blocks
 
 | Block | Rating / state | What it does |
-| --- | --- | --- |
+| --- | --- |
 | Main Incomer | MCCB | Sized for total load and cable, with clear isolation for the whole board. |
 | Busbar | SINGLE-LINE | One bar drawn for the three phases; feeders are allocated R/Y/B to balance load. |
 | Essential Loads | BACKUP CARRIED | Lights, fans and IT: fed through changeover so backup carries them on outage. |

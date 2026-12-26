@@ -1,4 +1,4 @@
-# FIG. 09: Substation Battery & DC Control Supply
+# Substation Battery & DC Control Supply
 
 **Category:** Power Sector & Distribution  
 **Author:** [Abdullah Al Mamun](https://github.com/mamun01eee)  
@@ -13,7 +13,7 @@ Breakers and relays need power even when AC fails: battery bank and charger feed
 ## Components and blocks
 
 | Block | Rating / state | What it does |
-| --- | --- | --- |
+| --- | --- |
 | AC Supply | CHARGER INPUT | Station AC feeds the battery charger; loss of AC raises an alarm, DC carries on. |
 | Battery Charger | CHARGING | Charger keeps the bank on float charge and can boost after a discharge. |
 | Battery Bank | STORED ENERGY | Series battery bank stores energy for tripping and control during AC failure. |

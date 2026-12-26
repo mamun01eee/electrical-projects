@@ -1,4 +1,4 @@
-# FIG. 06: Earthing & Lightning Protection
+# Earthing & Lightning Protection
 
 **Category:** Power Sector & Distribution  
 **Author:** [Abdullah Al Mamun](https://github.com/mamun01eee)  
@@ -13,7 +13,7 @@ Lightning and fault current need a deliberate, low-resistance path to earth. Cur
 ## Components and blocks
 
 | Block | Rating / state | What it does |
-| --- | --- | --- |
+| --- | --- |
 | Air Terminal | INTERCEPT POINT | Highest planned point intercepts the strike. |
 | Down Conductor | STRAIGHT RUN | Straight bonded run with a test link, down to the earth pit. |
 | Earth Pit | ELECTRODE | Electrode with test link; resistance measured and recorded, not assumed. |

@@ -1,4 +1,4 @@
-# FIG. 22: Solar Street Light System
+# Solar Street Light System
 
 **Category:** IPS, Solar, Backup & Control  
 **Author:** [Abdullah Al Mamun](https://github.com/mamun01eee)  
@@ -13,7 +13,7 @@ A complete off-grid light: PV panel charges a battery through a controller by da
 ## Components and blocks
 
 | Block | Rating / state | What it does |
-| --- | --- | --- |
+| --- | --- |
 | PV Panel | GENERATION | Panel sized for nightly load plus cloudy-day autonomy, tilted and facing the sun path. |
 | Charge Controller | CONTROL | MPPT controller charges efficiently and switches the lamp on at dusk, off at dawn. |
 | Battery | STORAGE | Battery stores daytime energy; depth of discharge limited to protect life. |

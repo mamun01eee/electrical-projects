@@ -1,4 +1,4 @@
-# FIG. 25: Transistor and MOSFET Switching
+# Transistor and MOSFET Switching
 
 **Category:** Electronics  
 **Author:** [Abdullah Al Mamun](https://github.com/mamun01eee)  
@@ -13,7 +13,7 @@ Step by step: a small control signal from a switch, sensor or microcontroller pi
 ## Components and blocks
 
 | Block | Rating / state | What it does |
-| --- | --- | --- |
+| --- | --- |
 | Control Input | INPUT | Low-power control signal from a switch, sensor or microcontroller pin. |
 | Base / Gate Resistor | DRIVE | Limits base current for a BJT and controls gate charge for a MOSFET; a pull-down keeps it off at rest. |
 | BJT / MOSFET | SWITCH | Transistor saturates or MOSFET channel opens fully: load current flows with minimal voltage drop. |

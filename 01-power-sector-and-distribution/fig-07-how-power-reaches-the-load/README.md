@@ -1,4 +1,4 @@
-# FIG. 07: How Power Reaches the Load
+# How Power Reaches the Load
 
 **Category:** Power Sector & Distribution  
 **Author:** [Abdullah Al Mamun](https://github.com/mamun01eee)  
@@ -13,7 +13,7 @@ The last journey of electricity inside a building: service line and meter, main 
 ## Components and blocks
 
 | Block | Rating / state | What it does |
-| --- | --- | --- |
+| --- | --- |
 | Service Line | INCOMER | Utility service line brings the supply to the premises at 400 V three-phase or 230 V single-phase. |
 | Energy Meter | METERING | The meter records consumption; it is sealed by the utility and never bypassed. |
 | Main Switch | MAIN ISOLATION | One switch isolates the whole installation for safe maintenance. |

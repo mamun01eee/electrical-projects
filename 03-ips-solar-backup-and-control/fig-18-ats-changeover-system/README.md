@@ -1,4 +1,4 @@
-# FIG. 18: ATS / Changeover System
+# ATS / Changeover System
 
 **Category:** IPS, Solar, Backup & Control  
 **Author:** [Abdullah Al Mamun](https://github.com/mamun01eee)  
@@ -13,7 +13,7 @@ Grid fails, generator starts, load transfers: break-before-make, with a both-ope
 ## Components and blocks
 
 | Block | Rating / state | What it does |
-| --- | --- | --- |
+| --- | --- |
 | Grid | MAINS SOURCE | Normal source; the controller watches its voltage continuously. |
 | Generator | AUTO-START | Cranks and builds voltage and frequency only after a grid failure; its rotor turns only while it runs. |
 | ATS | INTERLOCKED BLADES | Two blades pivot on the common load bus; mechanical and electrical interlock stops both closing together. |

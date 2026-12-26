@@ -1,4 +1,4 @@
-# FIG. 11: Star-Delta Starter
+# Star-Delta Starter
 
 **Category:** Motor Control, Switchgear & Protection  
 **Author:** [Abdullah Al Mamun](https://github.com/mamun01eee)  
@@ -13,7 +13,7 @@ Start in star to cut starting current, run in delta for full torque. KM1 feeds U
 ## Components and blocks
 
 | Block | Rating / state | What it does |
-| --- | --- | --- |
+| --- | --- |
 | KM1 Main | LINE CONTACTOR | Closes first and stays closed; overload in the line, set to motor full-load current. |
 | KM2 Star | START | Bridges U2-V2-W2; each winding sees 1/√3 voltage, starting current about one-third. |
 | KM3 Delta | RUN | Feeds U2/V2/W2 with phase rotation preserved so the motor keeps turning the same way. |

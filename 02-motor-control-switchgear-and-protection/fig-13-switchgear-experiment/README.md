@@ -1,4 +1,4 @@
-# FIG. 13: Switchgear Experiment
+# Switchgear Experiment
 
 **Category:** Motor Control, Switchgear & Protection  
 **Author:** [Abdullah Al Mamun](https://github.com/mamun01eee)  
@@ -13,7 +13,7 @@ Experimental work with switchgear: how breakers, contactors and protective devic
 ## Components and blocks
 
 | Block | Rating / state | What it does |
-| --- | --- | --- |
+| --- | --- |
 | Supply | INCOMER | Incoming supply to the switchgear experiment: isolated and proved dead before work. |
 | Isolator | SHOWN OPEN | Visible isolation point, drawn open so no flow reaches the load; never used to break load current. |
 | Breaker | ON · TRIPS ON FAULT | Circuit breaker protects the feeder and trips automatically under fault conditions. |

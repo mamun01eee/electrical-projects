@@ -1,4 +1,4 @@
-# FIG. 20: Automatic Water Level / Pump Controller
+# Automatic Water Level / Pump Controller
 
 **Category:** IPS, Solar, Backup & Control  
 **Author:** [Abdullah Al Mamun](https://github.com/mamun01eee)  
@@ -13,7 +13,7 @@ Tank level decides, controller thinks, contactor switches the pump. Suction and 
 ## Components and blocks
 
 | Block | Rating / state | What it does |
-| --- | --- | --- |
+| --- | --- |
 | Overhead Tank | HIGH / LOW FLOATS | Floats move with the water level between the LOW and HIGH marks. |
 | Controller | LEVEL LOGIC | One set of float signals plus the sump dry-run float: no duplicate sensors. |
 | Contactor + Overload | PUMP SWITCHING | Supply through MCB and H/O/A selector, contactor and overload to the pump motor. |

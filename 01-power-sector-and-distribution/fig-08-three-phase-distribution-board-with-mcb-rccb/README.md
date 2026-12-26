@@ -1,4 +1,4 @@
-# FIG. 08: Three-Phase Distribution Board with MCB/RCCB
+# Three-Phase Distribution Board with MCB/RCCB
 
 **Category:** Power Sector & Distribution  
 **Author:** [Abdullah Al Mamun](https://github.com/mamun01eee)  
@@ -13,7 +13,7 @@ A three-phase board built and wired by hand: incomer MCCB, busbar chamber, RCCB 
 ## Components and blocks
 
 | Block | Rating / state | What it does |
-| --- | --- | --- |
+| --- | --- |
 | Incomer MCCB | INCOMER | Main MCCB protects the board and cable against overload and short-circuit. |
 | Busbar Chamber | BUSBARS | Copper busbars distribute the three phases; neutral and earth bars kept separate and labelled. |
 | RCCB Groups | EARTH LEAKAGE | RCCBs trip on 30 mA leakage to protect people; circuits grouped so one trip does not kill the whole board. |

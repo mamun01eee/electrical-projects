@@ -1,4 +1,4 @@
-# FIG. 15: Motor Rewinding & Testing
+# Motor Rewinding & Testing
 
 **Category:** Motor Control, Switchgear & Protection  
 **Author:** [Abdullah Al Mamun](https://github.com/mamun01eee)  
@@ -13,7 +13,7 @@ A burnt three-phase motor is not scrap: record and lock out, strip and test the 
 ## Components and blocks
 
 | Block | Rating / state | What it does |
-| --- | --- | --- |
+| --- | --- |
 | Record + LOTO | DATA FIRST | Record winding data and lock out before touching the motor. |
 | Strip + Core Test | OLD WINDING OUT | Slots cleaned; core damage checked before new copper goes in. |
 | Slot Liner | INSULATION | Liners fitted before winding. |

@@ -1,4 +1,4 @@
-# FIG. 14: DOL Motor Starter
+# DOL Motor Starter
 
 **Category:** Motor Control, Switchgear & Protection  
 **Author:** [Abdullah Al Mamun](https://github.com/mamun01eee)  
@@ -13,7 +13,7 @@ Direct-on-line starting: full voltage to the motor through one contactor, with t
 ## Components and blocks
 
 | Block | Rating / state | What it does |
-| --- | --- | --- |
+| --- | --- |
 | Supply | 3-PHASE | Power circuit supply through the MCCB. |
 | MCCB | SHORT-CIRCUIT | Protects the starter and cable against short-circuit. |
 | Contactor KM | MAIN + AUX CONTACTS | Main contacts carry motor current; the auxiliary contact seals the coil in. |

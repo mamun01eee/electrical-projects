@@ -1,4 +1,4 @@
-# FIG. 19: Hybrid Solar IPS System
+# Hybrid Solar IPS System
 
 **Category:** IPS, Solar, Backup & Control  
 **Author:** [Abdullah Al Mamun](https://github.com/mamun01eee)  
@@ -13,7 +13,7 @@ Solar charges by day, battery carries the night, grid tops up when needed. Each 
 ## Components and blocks
 
 | Block | Rating / state | What it does |
-| --- | --- | --- |
+| --- | --- |
 | Solar Panel | PV PORT · DC BREAKER + SPD | Array through DC protection to the PV port; frame earthed. |
 | Hybrid Inverter | FOUR PORTS | PV, battery, AC output and grid ports kept separate and labelled. |
 | Battery Bank | BIDIRECTIONAL · FUSED | Charges by day, discharges at night, stops at low-voltage disconnect to protect battery life. |

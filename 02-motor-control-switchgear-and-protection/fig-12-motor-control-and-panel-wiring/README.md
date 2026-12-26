@@ -1,4 +1,4 @@
-# FIG. 12: Motor Control & Panel Wiring
+# Motor Control & Panel Wiring
 
 **Category:** Motor Control, Switchgear & Protection  
 **Author:** [Abdullah Al Mamun](https://github.com/mamun01eee)  
@@ -13,7 +13,7 @@ The core of my hands-on work: starter circuits, contactors and overload protecti
 ## Components and blocks
 
 | Block | Rating / state | What it does |
-| --- | --- | --- |
+| --- | --- |
 | MCCB | ON · THERMAL + MAGNETIC | Main protection and isolation for the starter: trips on overload and short-circuit. |
 | Contactor | COIL ON = POLES CLOSED | Main poles carry motor current when the coil is energised; auxiliary contacts seal in and indicate. |
 | Overload | 95-96 NC · SET TO FLC | Thermal overload relay set to motor full-load current; its NC contact drops the coil on trip. |

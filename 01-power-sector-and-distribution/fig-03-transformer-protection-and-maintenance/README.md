@@ -1,4 +1,4 @@
-# FIG. 03: Transformer Protection & Maintenance
+# Transformer Protection & Maintenance
 
 **Category:** Power Sector & Distribution  
 **Author:** [Abdullah Al Mamun](https://github.com/mamun01eee)  
@@ -13,7 +13,7 @@ The tank is only half the story: the conservator, Buchholz relay in the connecti
 ## Components and blocks
 
 | Block | Rating / state | What it does |
-| --- | --- | --- |
+| --- | --- |
 | Transformer Tank | CORE + WINDINGS IN OIL | Main tank with HV and LV bushings; tank earthed with its own earth lead. |
 | Conservator | SEPARATE OIL RESERVOIR | Elevated separate vessel; oil expands into it, air space sits above the oil. |
 | Buchholz Relay | IN THE PIPE | Sits in the pipe between tank and conservator. Slow gas collection raises the alarm; a sudden oil surge trips the breaker directly. |
